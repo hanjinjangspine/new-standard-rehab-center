@@ -1,3 +1,4 @@
+import { pageBackdrop } from "@/lib/page-backdrops";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PageHero from "@/components/PageHero";
@@ -22,7 +23,7 @@ export default function ProgramPage({ slug }: { slug: ProgramSlug }) {
   const h1 = page.h1 ?? page.title.replace(" | 새기준병원 회복재활센터", "");
 
   return (
-    <main>
+    <main {...pageBackdrop(slug)}>
       <SEOJsonLd
         data={webPageJsonLd({
           title: page.title,

@@ -5,7 +5,7 @@ import { hospitalInfo, rehabPhotos } from "@/lib/data";
 
 export default function HeroSection() {
   return (
-    <section className="relative overflow-hidden border-b border-[#D9E2E7] bg-[#F8FAFB] px-4 py-10 text-[#10283D] sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+    <section className="rehab-page-hero relative overflow-hidden border-b border-[#D9E2E7] bg-[#F8FAFB] px-4 py-10 text-[#10283D] sm:px-6 sm:py-12 lg:px-8 lg:py-16">
       <div className="relative mx-auto grid max-w-[1200px] gap-7 md:gap-9 lg:grid-cols-[minmax(0,0.96fr)_minmax(0,1.04fr)] lg:items-center lg:gap-12">
         <div className="order-1 min-w-0 ">
           <p className="inline-flex rounded-xl border border-[#D9E2E7] bg-white px-4 py-2 text-sm font-extrabold text-[#2B7366] shadow-sm md:px-5 md:py-2.5 md:text-base">

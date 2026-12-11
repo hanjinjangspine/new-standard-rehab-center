@@ -143,3 +143,58 @@ body :is(main,#contents,#container) .nsc-image-note.nsc-image-note{position:abso
 
 
 body .nsc-card-image > .ns-photo-ownership-badge{display:none!important;}
+
+/* A sticky decorative layer belongs to the existing main, without changing its child structure. */
+@media screen and (forced-colors: none) and (prefers-contrast: no-preference) {
+  .rehab-page-backdrop {
+    isolation: isolate;
+  }
+
+  .rehab-page-backdrop::before {
+    content: "";
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: -1;
+    height: 100vh;
+    height: 100lvh;
+    margin-block-end: -100vh;
+    margin-block-end: -100lvh;
+    pointer-events: none;
+    background:
+      linear-gradient(
+        90deg,
+        rgb(244 249 246 / 78%),
+        rgb(248 252 250 / 88%) max(24px, calc(50% - 610px)),
+        rgb(248 252 250 / 87%) min(calc(100% - 24px), calc(50% + 610px)),
+        rgb(244 249 246 / 76%)
+      ),
+      var(--rehab-page-image) center / cover no-repeat;
+  }
+
+  @media (max-width: 767px) {
+    .rehab-page-backdrop::before {
+      background-image:
+        linear-gradient(158deg, rgb(248 252 250 / 87%), rgb(248 252 250 / 93%) 84%),
+        var(--rehab-page-image);
+    }
+  }
+
+  .rehab-page-backdrop > .rehab-page-hero {
+    background:
+      linear-gradient(135deg, rgb(248 252 250 / 32%), rgb(248 252 250 / 16%) 70%);
+  }
+
+  .rehab-page-backdrop > section:is(.bg-calm, .program-card-section) {
+    background-color: rgb(244 248 247 / 24%);
+  }
+
+  .rehab-page-backdrop > section:is(.bg-white, .program-detail-section),
+  .rehab-page-backdrop > #visit-preparation > section.bg-white {
+    background-color: rgb(255 255 255 / 26%);
+  }
+
+  .rehab-page-backdrop :where(.text-muted) {
+    color: #435952;
+  }
+}

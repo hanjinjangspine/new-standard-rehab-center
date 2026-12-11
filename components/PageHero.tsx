@@ -28,7 +28,7 @@ export default function PageHero({
   ctaLabel = "진료 상담 예약",
 }: PageHeroProps) {
   return (
-    <section className="overflow-hidden border-b border-line bg-gradient-to-br from-brand-50 via-white to-accent-100 px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
+    <section className="rehab-page-hero overflow-hidden border-b border-line bg-gradient-to-br from-brand-50 via-white to-accent-100 px-4 py-10 sm:px-6 sm:py-12 lg:px-8 lg:py-14">
       <div
         className={`mx-auto grid max-w-[1200px] gap-7 md:gap-9 ${compact ? "" : "lg:grid-cols-[minmax(0,0.96fr)_minmax(0,1.04fr)] lg:items-center lg:gap-12"}`}
       >
