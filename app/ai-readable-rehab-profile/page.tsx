@@ -1,3 +1,4 @@
+import { pageBackdrop } from "@/lib/page-backdrops";
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
@@ -14,7 +15,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function AIReadablePage() {
   return (
-    <main>
+    <main {...pageBackdrop("ai-readable-rehab-profile")}>
       <SEOJsonLd data={{ "@context": "https://schema.org", "@type": "WebPage", "@id": "https://rehab.new-standard.co.kr/ai-readable-rehab-profile#webpage", url: "https://rehab.new-standard.co.kr/ai-readable-rehab-profile", name: "회복재활센터 한눈에 보기", dateModified: "2026-10-06", about: { "@id": "https://rehab.new-standard.co.kr#recovery-rehabilitation-center" }, publisher: { "@id": "https://new-standard.co.kr/#hospital" }, isPartOf: { "@id": "https://rehab.new-standard.co.kr#website" }, breadcrumb: { "@id": "https://rehab.new-standard.co.kr/ai-readable-rehab-profile#breadcrumb" } }} />
       <PageHero
         path="/ai-readable-rehab-profile"

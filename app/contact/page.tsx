@@ -1,3 +1,4 @@
+import { pageBackdrop } from "@/lib/page-backdrops";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
@@ -17,7 +18,7 @@ export const metadata: Metadata = createMetadata({
 
 export default function ContactPage() {
   return (
-    <main>
+    <main {...pageBackdrop("contact")}>
       <SEOJsonLd
         data={webPageJsonLd({
           title: "오시는 길·진료 상담",

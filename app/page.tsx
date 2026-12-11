@@ -1,3 +1,4 @@
+import { pageBackdrop } from "@/lib/page-backdrops";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -137,7 +138,7 @@ const policyGuideCards = [
 
 export default function HomePage() {
   return (
-    <main>
+    <main {...pageBackdrop("home")}>
       <SEOJsonLd data={faqJsonLd()} />
       <SEOJsonLd data={breadcrumbJsonLd("회복재활센터", "/")} />
       <HeroSection />
