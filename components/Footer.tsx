@@ -3,7 +3,7 @@ import { connectedCareLinks, hospitalInfo, navItems } from "@/lib/data";
 
 export default function Footer() {
   return (
-    <footer id="site-footer" className="border-t border-[#D9E2E7] bg-[#10283D] px-4 py-8 text-white sm:px-6 lg:px-8 lg:py-10">
+    <footer id="site-footer" className="isolate border-t border-[#D9E2E7] bg-[#10283D] px-4 py-8 text-white sm:px-6 lg:px-8 lg:py-10">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
           <div>
