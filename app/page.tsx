@@ -1,3 +1,4 @@
+import { doctorPortrait } from "@/lib/semantic-images";
 import { pageBackdrop } from "@/lib/page-backdrops";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -9,6 +10,7 @@ import HeroSection from "@/components/HeroSection";
 import ProgramGrid from "@/components/ProgramGrid";
 import SEOJsonLd from "@/components/SEOJsonLd";
 import SectionTitle from "@/components/SectionTitle";
+import StaffPhoto from "@/components/StaffPhoto";
 import SubtleImageCard from "@/components/SubtleImageCard";
 import TreatmentFlow from "@/components/TreatmentFlow";
 import { officialLinks, safetyCopy } from "@/lib/data";
@@ -34,8 +36,8 @@ const centerPrinciples = [
     title: "진단 기반 회복 상담",
     description:
       "통증 부위, 진찰 소견, 영상검사 결과, 치료 반응을 함께 확인해 회복관리 방향을 상담합니다.",
-    image: "/images/hospital/doctor-jang-desk-2026.jpg",
-    imageAlt: "진료실에서 상담을 준비하는 새기준병원 의료진",
+    image: doctorPortrait,
+    imageAlt: "새기준병원 장한진 원장의 공개 프로필 사진",
   },
   {
     title: "수술 후 기능 회복",
@@ -283,15 +285,7 @@ export default function HomePage() {
           />
           <div className="mt-10 grid gap-5 lg:grid-cols-[0.92fr_1.08fr]">
             <div className="overflow-hidden rounded-[28px] border border-line bg-calm shadow-sm">
-              <div className="relative aspect-[16/10]">
-                <Image
-                  src="/images/rehab/gallery-01.jpg"
-                  alt="새기준병원 공개 홍보사진: 치료 장비를 사용하는 재활치료실장"
-                  fill
-                  className="object-cover"
-                  sizes="(min-width: 1024px) 45vw, calc(100vw - 2rem)"
-                />
-              </div>
+              <StaffPhoto director />
               <div className="p-6">
                 <p className="text-sm font-extrabold uppercase tracking-[0.12em] text-brand-700">
                   물리치료사
@@ -396,7 +390,7 @@ export default function HomePage() {
               <p className="text-sm font-extrabold uppercase tracking-[0.12em] text-brand-100">
                 본원 진료 연결
               </p>
-              <h2 className="mt-3 text-3xl font-black leading-tight sm:text-4xl">
+              <h2 className="mt-3 text-[length:clamp(1.5rem,7.5vw,1.875rem)] font-black leading-tight [overflow-wrap:anywhere] sm:text-4xl">
                 본원·척추센터·관절센터와 이어지는 회복관리
               </h2>
               <p className="mt-5 text-lg leading-8 text-brand-50">

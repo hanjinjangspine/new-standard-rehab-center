@@ -6,7 +6,7 @@ import SEOJsonLd from "@/components/SEOJsonLd";
 import SubtleImageCard from "@/components/SubtleImageCard";
 import ManualVisitGuide from "@/components/ManualVisitGuide";
 import { ProgramSlug, programPages, safetyCopy } from "@/lib/data";
-import { programImage, relatedImage } from "@/lib/semantic-images";
+import { doctorPortrait, programImage, relatedImage } from "@/lib/semantic-images";
 import { webPageJsonLd } from "@/lib/seo";
 
 const detailImages: Record<string, string> = {
@@ -91,7 +91,7 @@ export default function ProgramPage({ slug }: { slug: ProgramSlug }) {
           <InfoCard
             title="진료에서 확인하는 것"
             items={page.checks}
-            image="/images/hospital/doctor-jang-desk-2026.jpg"
+            image={doctorPortrait}
           />
           <InfoCard
             title="회복관리 방향"

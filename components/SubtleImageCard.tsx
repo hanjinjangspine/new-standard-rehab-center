@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
 import { explanatoryImageAlt } from "@/lib/visual-image-labels";
-import { photoDescriptions } from "@/lib/semantic-images";
+import StaffPhoto from "@/components/StaffPhoto";
+import { doctorPortrait, photoDescriptions } from "@/lib/semantic-images";
 
 export default function SubtleImageCard({
   image,
@@ -27,9 +28,13 @@ export default function SubtleImageCard({
     >
       {image && (
         <figure className="mb-5 overflow-hidden rounded-xl" data-semantic-image={image}>
-          <div className="relative aspect-[16/9] bg-brand-50">
-            <Image src={image} alt={explanatoryImageAlt(image, photoDescriptions[image] ?? "새기준병원 공개 시설 사진")} fill sizes={sizes} className={`object-cover ${imagePosition}`} />
-          </div>
+          {image === doctorPortrait ? (
+            <StaffPhoto />
+          ) : (
+            <div className="relative aspect-[16/9] bg-brand-50">
+              <Image src={image} alt={explanatoryImageAlt(image, photoDescriptions[image] ?? "새기준병원 공개 시설 사진")} fill sizes={sizes} className={`object-cover ${imagePosition}`} />
+            </div>
+          )}
           <figcaption className={`px-1 pt-2 text-xs leading-5 ${tone === "dark" ? "text-brand-100" : "text-muted"}`}>
             {image.includes("/content-images-v5/") && !/(exterior|hospital|facility)\.webp$/.test(image) ? "AI 설명용 연출 이미지" : "새기준병원 공개 사진"}
           </figcaption>
