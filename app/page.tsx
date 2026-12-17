@@ -390,7 +390,7 @@ export default function HomePage() {
               <p className="text-sm font-extrabold uppercase tracking-[0.12em] text-brand-100">
                 본원 진료 연결
               </p>
-              <h2 className="mt-3 text-3xl font-black leading-tight sm:text-4xl">
+              <h2 className="mt-3 text-3xl font-black leading-tight [overflow-wrap:anywhere] sm:text-4xl">
                 본원·척추센터·관절센터와 이어지는 회복관리
               </h2>
               <p className="mt-5 text-lg leading-8 text-brand-50">
