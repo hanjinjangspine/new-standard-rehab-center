@@ -1,9 +1,10 @@
+import { doctorPortrait } from "@/lib/semantic-images";
 import { treatmentFlow } from "@/lib/data";
 import SubtleImageCard from "@/components/SubtleImageCard";
 
 const flowImages = [
   "/images/content-images-v5/posture.webp",
-  "/images/hospital/doctor-jang-desk-2026.jpg",
+  doctorPortrait,
   "/images/rehab/rehab-room-02.jpg",
   "/images/content-images-v5/recovery.webp"
 ];
